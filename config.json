@@ -1,0 +1,35 @@
+{
+  "config_version": 15,
+  "settings": {
+    "game_window_title": "Revolution Idle",
+    "image_folder": "images",
+    "memory_file": "bot_memory.json",
+    "strategy_file": "strategy_guide_global.txt",
+    "loop_delay_seconds": 1.0,
+    "rl_exploration_rate": 0.15,
+    "rl_reward_wait_seconds": 2.0,
+    "rediscover_screen_every_n_loops": 1000,
+    "stuck_timer_loops": 20,
+    "navigation_tabs": [
+      "main_tab",
+      "infinity_tab",
+      "atom_tab",
+      "sword_tab",
+      "prestige_tab",
+      "robot_tab"
+    ],
+    "tesseract_cmd_path": "C:\\Program Files\\Tesseract-OCR"
+  },
+  "ocr_regions": {
+    "__comment__": "Auto-filled by Discovery or Mode 3."
+  },
+  "all_buttons": {
+    "__comment__": "Auto-filled by Discovery."
+  },
+  "screens": {
+    "__comment__": "Auto-filled by Discovery."
+  },
+  "heuristic_priority": {
+    "__comment__": "Auto-filled by Discovery."
+  }
+}
